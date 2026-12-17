@@ -1,35 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verdade ou Narrativa — Dale un tema a la IA y te dirá qué es verdad, con fuentes</title>
 <meta name="description" content="¿Recibiste un video, una publicación o una noticia y quieres saber qué es verdad? Pega una instrucción en tu IA y recibe una tarjeta por afirmación, con su fuente y un sello: comprobado, teoría sin pruebas o narrativa.">
 <meta property="og:title" content="Recibiste un video. La IA verifica cada afirmación y le asigna un sello y una fuente.">
-<meta property="og:description" content="Usa una instrucción lista para pegar en cualquier IA. Distingue entre lo comprobado, las teorías sin pruebas y las narrativas, con fuentes. También puedes crear una página visual con Claude Code o Codex. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/verdade-ou-narrativa/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/verdade-ou-narrativa/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/verdade-ou-narrativa/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/verdade-ou-narrativa/guia/es/">
+<meta property="og:description" content="Usa una instrucción lista para pegar en cualquier IA. Distingue entre lo comprobado, las teorías sin pruebas y las narrativas, con fuentes. También puedes crear una página visual con Claude Code o Codex. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
-    --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a; --dash:#4b4b5a;
+    --txt:#e8e6e0; --mut:#9a97a8;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#1a1a2e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -336,9 +337,7 @@
   <span class="marca">
     <a class="logo" href="#top">🔎 Verdade ou Narrativa</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">Los 4 sellos</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -434,7 +433,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">Los 4 sellos</p>
 <h2>Los 4 sellos, uno por uno</h2>
-<p class="sub">Cada afirmación recibe uno de estos sellos. La animación muestra qué busca la IA antes de asignarlo. Los ejemplos salen del caso resuelto de las 10 dimensiones (la <a href="https://inematds.github.io/dez-dimensoes/guia/es/" target="_blank" rel="noopener">guía Dez Dimensões</a>, con una animación por dimensión) y de las pruebas del kit.</p>
+<p class="sub">Cada afirmación recibe uno de estos sellos. La animación muestra qué busca la IA antes de asignarlo. Los ejemplos salen del caso resuelto de las 10 dimensiones (la <a href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/es/" target="_blank" rel="noopener">guía Dez Dimensões</a>, con una animación por dimensión) y de las pruebas del kit.</p>
 <div class="jeitos-l">
 
 <article class="jeito-l">
@@ -629,7 +628,7 @@
 <ul class="lista sim">
 <li><div><strong>Dónde pegar:</strong><span>en Claude Code o Codex, asistentes de IA que trabajan con archivos en tu computadora.</span></div></li>
 <li><div><strong>Qué necesitas:</strong><span>tener uno de los dos instalado y contar con un plan de pago de Anthropic (Claude) o de OpenAI (ChatGPT). Si no lo tienes, usa el chat. Recibirás el mismo resultado en tarjetas.</span></div></li>
-<li><div><strong>Qué recibes:</strong><span>una página donde aparece un sello en cada tarjeta, con un resumen y una tabla. El kit revisa la página antes de entregártela. <a href="https://inematds.github.io/verdade-ou-narrativa/exemplos/dez-dimensoes.html" target="_blank" rel="noopener">Mira un ejemplo</a> (en portugués).</span></div></li>
+<li><div><strong>Qué recibes:</strong><span>una página donde aparece un sello en cada tarjeta, con un resumen y una tabla. El kit revisa la página antes de entregártela. <a href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/exemplos/dez-dimensoes.html" target="_blank" rel="noopener">Mira un ejemplo</a> (en portugués).</span></div></li>
 </ul>
 </div>
 </div>
@@ -642,7 +641,7 @@
 <pre id="pedidoTxt">Quiero verificar un tema con el método «verdad o narrativa».
 Tema: [ESCRIBE AQUÍ EL TEMA, EL ENLACE O EL TEXTO QUE RECIBISTE]
 
-Reglas (el método completo está en https://github.com/inematds/verdade-ou-narrativa/blob/main/metodo.es.md. Si no puedes abrir el enlace, sigue estas reglas):
+Reglas (el método completo está en https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa/blob/main/metodo.es.md. Si no puedes abrir el enlace, sigue estas reglas):
 1. Enumera hasta 12 afirmaciones principales sobre el tema. Escribe cada una con tus propias palabras, sin copiar el original.
 2. Ponle un sello a cada afirmación: ✅ Comprobado (medido o documentado), 🟡 Teoría sin pruebas (hipótesis seria que aún no se ha confirmado), ❌ Narrativa (se presenta como un hecho, pero es un relato, una opinión o una exageración, o la fuente dice lo contrario) o ❔ No se pudo verificar.
 3. Cada sello necesita una fuente con enlace. Nunca inventes una fuente. Si no hay fuente, usa el sello ❔. «Sin pruebas» no significa «falso».
@@ -650,13 +649,13 @@ Reglas (el método completo está en https://github.com/inematds/verdade-ou-narr
 5. Al final, muestra un resumen con el número de afirmaciones de cada sello y una frase que diga qué es verdad y qué es narrativa.
 6. Si puedes buscar en internet, hazlo. Si no, avisa al inicio de la respuesta.
 6b. Responde en español.
-Si puedes crear archivos en mi computadora (Claude Code, Codex), descarga https://github.com/inematds/verdade-ou-narrativa, sigue las instrucciones de PAGINA.md y entrégame también la página visual.</pre>
+Si puedes crear archivos en mi computadora (Claude Code, Codex), descarga https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa, sigue las instrucciones de PAGINA.md y entrégame también la página visual.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres ver cómo funciona, sin instalar nada?</h3><p class="mut">Abre <a href="https://inematds.github.io/verdade-ou-narrativa/exemplos/dez-dimensoes.html" target="_blank" rel="noopener">el ejemplo resuelto</a> (en portugués): el video de las 10 dimensiones, con 11 afirmaciones y un sello en cada una.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">Para usar el chat no necesitas descargar nada. Para la página visual, el repositorio (la carpeta pública del proyecto en GitHub) está en <a href="https://github.com/inematds/verdade-ou-narrativa" target="_blank" rel="noopener">github.com/inematds/verdade-ou-narrativa</a>. La instrucción ya le pide a la IA que lo descargue.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">El <a href="https://github.com/inematds/verdade-ou-narrativa/blob/main/README.es.md" target="_blank" rel="noopener">README</a> explica la plantilla de la página, el verificador y las pruebas.</p></div>
+<div class="bloco"><h3>¿Solo quieres ver cómo funciona, sin instalar nada?</h3><p class="mut">Abre <a href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/exemplos/dez-dimensoes.html" target="_blank" rel="noopener">el ejemplo resuelto</a> (en portugués): el video de las 10 dimensiones, con 11 afirmaciones y un sello en cada una.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">Para usar el chat no necesitas descargar nada. Para la página visual, el repositorio (la carpeta pública del proyecto en GitHub) está en <a href="https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-verdade-ou-narrativa</a>. La instrucción ya le pide a la IA que lo descargue.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">El <a href="https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa/blob/main/README.es.md" target="_blank" rel="noopener">README</a> explica la plantilla de la página, el verificador y las pruebas.</p></div>
 </div>
 </div></div></section>
 
@@ -673,7 +672,7 @@ Si puedes crear archivos en mi computadora (Claude Code, Codex), descarga https:
 <div class="numero"><b>~1 min</b><span>por respuesta en la conversación (de 50 a 59 segundos). La página visual tardó menos de 2 minutos y pasó la revisión del kit al primer intento.</span></div>
 <div class="numero"><b>11</b><span>pruebas automáticas del kit. Detectan sellos sin fuente, fuentes sin enlace y restos de texto de la plantilla.</span></div>
 </div>
-<p class="sub" style="font-size:.93rem">Prueba del 16 de diciembre de 2026 con Claude y búsqueda en internet. Con otra IA, el tiempo y las fuentes pueden variar. Las respuestas completas están en la carpeta <a href="https://github.com/inematds/verdade-ou-narrativa/tree/main/exemplos" target="_blank" rel="noopener">de ejemplos</a> (en portugués).</p>
+<p class="sub" style="font-size:.93rem">Prueba del 16 de diciembre de 2026 con Claude y búsqueda en internet. Con otra IA, el tiempo y las fuentes pueden variar. Las respuestas completas están en la carpeta <a href="https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa/tree/main/exemplos" target="_blank" rel="noopener">de ejemplos</a> (en portugués).</p>
 </div></section>
 
 <section id="perguntas"><div class="wrap"><div class="col">
@@ -691,18 +690,18 @@ Si puedes crear archivos en mi computadora (Claude Code, Codex), descarga https:
 
 <section class="fecho"><div class="wrap">
 <h2>¿Qué fue lo último que compartiste sin verificar?</h2>
-<p>El kit Verdade ou Narrativa es gratis en inema.club, directo en internet.</p>
+<p>El kit Verdade ou Narrativa es gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="#jeitos">Los 4 sellos</a><a href="https://inematds.github.io/verdade-ou-narrativa/exemplos/dez-dimensoes.html" target="_blank" rel="noopener">El ejemplo de las 10 dimensiones</a> (en portugués)<a href="https://github.com/inematds/verdade-ou-narrativa" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
+<p class="tresv"><a href="#jeitos">Los 4 sellos</a><a href="https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/exemplos/dez-dimensoes.html" target="_blank" rel="noopener">El ejemplo de las 10 dimensiones</a> (en portugués)<a href="https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa" target="_blank" rel="noopener">El proyecto en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Verdade ou Narrativa · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/verdade-ou-narrativa" target="_blank" rel="noopener">GitHub</a>
+    <span>Verdade ou Narrativa · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

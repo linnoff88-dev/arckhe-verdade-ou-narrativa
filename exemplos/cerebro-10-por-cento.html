@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Verdade ou narrativa — Usamos só 10% do cérebro?</title>
 <!--
-  Modelo do kit verdade-ou-narrativa (https://github.com/inematds/verdade-ou-narrativa).
+  Modelo do kit verdade-ou-narrativa (https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa).
   Quem preenche (a IA) mexe SÓ no bloco <script id="dados"> abaixo e no <title>.
   Selos válidos: "comprovado", "teoria", "narrativa", "nao-conferido". "idioma": "pt", "en" ou "es" (rótulos da página).
   Todo selo, menos "nao-conferido", precisa de fonte com link (http...). Confira com: python3 confere.py <arquivo>.html
@@ -89,9 +90,9 @@
 }
 </script>
 <style>
-:root{--bg:#0c0c10;--card:#16161d;--line:#2a2a35;--txt:#ececf1;--mut:#a1a1b0;--amb:#FACC15;
-  --ok:#22c55e;--te:#eab308;--na:#ef4444;--nc:#94a3b8}
-@media (prefers-color-scheme:light){:root{--bg:#fafaf9;--card:#fff;--line:#e4e4e7;--txt:#18181b;--mut:#52525b;--amb:#a16207;--ok:#15803d;--te:#a16207;--na:#b91c1c;--nc:#475569}}
+:root{--bg:#0a0a14;--card:#16161d;--line:#2a2a35;--txt:#ececf1;--mut:#a1a1b0;--amb:#6C67BD;
+  --ok:#22c55e;--te:#6c67bd;--na:#ef4444;--nc:#94a3b8}
+@media (prefers-color-scheme:light){:root{--bg:#fafaf9;--card:#fff;--line:#e4e4e7;--txt:#18181b;--mut:#52525b;--amb:#6C67BD;--ok:#15803d;--te:#6C67BD;--na:#b91c1c;--nc:#475569}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 Inter,system-ui,sans-serif}
 .wrap{max-width:900px;margin:0 auto;padding:32px 20px 64px}
@@ -199,8 +200,8 @@ footer{margin-top:40px;font-size:.85rem;color:var(--mut)}
     var b=el('div');var n=el('b','s-'+k,String(conta[k]));b.appendChild(n);b.appendChild(el('span',null,NOMES[k]));pl.appendChild(b);
     var i=el('i');i.style.background=CORES[k];i.dataset.w=(total?conta[k]/total*100:0)+'%';ba.appendChild(i);
   });
-  var rp=document.getElementById('rodape'),a1=el('a',null,'verdade-ou-narrativa'),a2=el('a',null,'inema.club');
-  a1.href='https://github.com/inematds/verdade-ou-narrativa';a2.href='https://inema.club';a1.target=a2.target='_blank';a1.rel=a2.rel='noopener';
+  var rp=document.getElementById('rodape'),a1=el('a',null,'verdade-ou-narrativa'),a2=el('a',null,'arckhe');
+  a1.href='https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa';a2.href='https://arckhe';a1.target=a2.target='_blank';a1.rel=a2.rel='noopener';
   rp.appendChild(document.createTextNode(L.rodape[0]));rp.appendChild(a1);rp.appendChild(document.createTextNode(L.rodape[1]));rp.appendChild(a2);rp.appendChild(document.createTextNode(L.rodape[2]));
   var reduz=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var cards=[].slice.call(cs.children),barras=[].slice.call(ba.children),timers=[];

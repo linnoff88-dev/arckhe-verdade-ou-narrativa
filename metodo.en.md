@@ -47,4 +47,4 @@ Follow [PAGINA.md](PAGINA.md) (in Portuguese): turn the cards into an HTML page 
 
 ## Worked example
 
-[The video about the 10 dimensions](exemplos/dez-dimensoes.html) (in Portuguese) covers 11 claims with sources. Five are proven and six are narratives. The longer version, with an animation for each dimension, is available at [inematds.github.io/dez-dimensoes/guia/](https://inematds.github.io/dez-dimensoes/guia/).
+[The video about the 10 dimensions](exemplos/dez-dimensoes.html) (in Portuguese) covers 11 claims with sources. Five are proven and six are narratives. The longer version, with an animation for each dimension, is available at [https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/).

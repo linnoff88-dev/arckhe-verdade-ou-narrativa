@@ -47,4 +47,4 @@ Siga o [PAGINA.md](PAGINA.md): os cartões viram uma página HTML com selos anim
 
 ## Exemplo resolvido
 
-[O vídeo das 10 dimensões](exemplos/dez-dimensoes.html): 11 afirmações, 5 comprovadas e 6 narrativas, com fonte. A versão longa, com animação de cada dimensão, está em [inematds.github.io/dez-dimensoes/guia/](https://inematds.github.io/dez-dimensoes/guia/).
+[O vídeo das 10 dimensões](exemplos/dez-dimensoes.html): 11 afirmações, 5 comprovadas e 6 narrativas, com fonte. A versão longa, com animação de cada dimensão, está em [https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/).

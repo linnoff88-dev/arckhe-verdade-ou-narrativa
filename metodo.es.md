@@ -47,4 +47,4 @@ Sigue las instrucciones de [PAGINA.md](PAGINA.md) (en portugués) para convertir
 
 ## Ejemplo resuelto
 
-[El video de las 10 dimensiones](exemplos/dez-dimensoes.html) (en portugués) presenta 11 afirmaciones, 5 comprobadas y 6 narrativas, con sus fuentes. La versión larga, con una animación para cada dimensión, está en [inematds.github.io/dez-dimensoes/guia/](https://inematds.github.io/dez-dimensoes/guia/).
+[El video de las 10 dimensiones](exemplos/dez-dimensoes.html) (en portugués) presenta 11 afirmaciones, 5 comprobadas y 6 narrativas, con sus fuentes. La versión larga, con una animación para cada dimensión, está en [https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/).

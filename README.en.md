@@ -1,6 +1,6 @@
 # 🔎 Verdade ou Narrativa — Truth or Narrative
 
-[![Verdade ou Narrativa — Truth or Narrative](guia/assets/banner-en.jpg)](https://inematds.github.io/verdade-ou-narrativa/guia/en/)
+[![Verdade ou Narrativa — Truth or Narrative](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You received a video, a post, or a news story and want to know which parts are t
 
 ## 📖 User guide
 
-Full guide with a landing page and step-by-step instructions at **https://inematds.github.io/verdade-ou-narrativa/guia/en/**
+Full guide with a landing page and step-by-step instructions at **https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/en/**
 
 ## The prompt
 
@@ -20,7 +20,7 @@ Copy the prompt, replace the topic line, and paste it into your AI tool. The sam
 I want to check a topic using the "truth or narrative" method.
 Topic: [WRITE HERE: the topic, link, or text you received]
 
-Rules (the full method is at https://github.com/inematds/verdade-ou-narrativa/blob/main/metodo.en.md. If you can't open it, follow these rules):
+Rules (the full method is at https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa/blob/main/metodo.en.md. If you can't open it, follow these rules):
 1. List up to 12 main claims about the topic. Put each claim in your own words without copying the original.
 2. Give each claim a label: ✅ Verified (measured or documented), 🟡 Unproven theory (a serious hypothesis that has yet to be confirmed), ❌ Narrative (presented as fact when it is a story, opinion, or exaggeration, or when the source contradicts it), or ❔ Couldn’t verify.
 3. Each label needs a source link. Never make up a source. If you have no source, use ❔. "Unproven" does not mean "false".
@@ -28,13 +28,13 @@ Rules (the full method is at https://github.com/inematds/verdade-ou-narrativa/bl
 5. At the end, give the tally for each label and one sentence explaining what is true and what is narrative.
 6. If you can search the web, do so. If you can't, say so at the start of your response.
 6b. Respond in English.
-If you can create files on my computer (Claude Code, Codex), download https://github.com/inematds/verdade-ou-narrativa, follow the instructions in PAGINA.md, and give me the visual page as well.
+If you can create files on my computer (Claude Code, Codex), download https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa, follow the instructions in PAGINA.md, and give me the visual page as well.
 ```
 
 ## Examples
 
-- The [video about the 10 dimensions](https://inematds.github.io/verdade-ou-narrativa/exemplos/dez-dimensoes.html) (in Portuguese) has a visual page with results for 11 claims (5 ✅ and 6 ❌). The longer version, with one animation per dimension, is in the [dez-dimensoes guide](https://inematds.github.io/dez-dimensoes/guia/) (in Portuguese).
-- Claude Code followed the prompt to build the visual page for [10% of the brain](https://inematds.github.io/verdade-ou-narrativa/exemplos/cerebro-10-por-cento.html) (in Portuguese) in the December 16, 2026 test.
+- The [video about the 10 dimensions](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/exemplos/dez-dimensoes.html) (in Portuguese) has a visual page with results for 11 claims (5 ✅ and 6 ❌). The longer version, with one animation per dimension, is in the [dez-dimensoes guide](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/) (in Portuguese).
+- Claude Code followed the prompt to build the visual page for [10% of the brain](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/exemplos/cerebro-10-por-cento.html) (in Portuguese) in the December 16, 2026 test.
 - Chat responses from the same test include [8 glasses of water](exemplos/conversa-agua.md) (in Portuguese), [10% of the brain](exemplos/conversa-cerebro.md) (in Portuguese), and [the Moon moving away](exemplos/conversa-lua.md) (in Portuguese).
 
 ---
@@ -62,7 +62,7 @@ The chat option requires no installation. To build the visual page, use the setu
 - **Tests**
 
 ```bash
-git clone https://github.com/inematds/verdade-ou-narrativa
+git clone https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa
 cd verdade-ou-narrativa
 python3 -m unittest discover -s tests      # 11 tests
 python3 confere.py exemplos/*.html         # ✓ for both examples
@@ -84,17 +84,17 @@ During the test, the link to `metodo.md` (in Portuguese) still returned HTTP 404
 |---|---|---|---|
 | 1 | Copy the prompt from the guide and replace the topic | — | 🧠 You |
 | 2a | In chat, the AI responds with the cards and tally | — | 🤖 The chat AI |
-| 2b | For the visual page, the AI clones the repo and fills in `modelo/pagina.html` | `git clone https://github.com/inematds/verdade-ou-narrativa` | 🤖 Claude Code / Codex |
+| 2b | For the visual page, the AI clones the repo and fills in `modelo/pagina.html` | `git clone https://github.com/linnoff88-dev/arckhe-verdade-ou-narrativa` | 🤖 Claude Code / Codex |
 | 3 | The script validates the page | `python3 confere.py saida/verdade-<assunto>.html` | ⚙️ Script |
 | 4 | Open the page and click the source links | Open the `.html` file in a browser | 🧠 You |
 | 5 | Run the tests before changing the template | `python3 -m unittest discover -s tests` | ⚙️ Script |
 
 ## Three ways to explore the project
 
-- **Roadmap (understand)** — The [guide](https://inematds.github.io/verdade-ou-narrativa/guia/en/).
+- **Roadmap (understand)** — The [guide](https://linnoff88-dev.github.io/arckhe-verdade-ou-narrativa/guia/en/).
 - **Kit (use)** — This repository contains the template, validator, and tests.
 - **Playbook (build from scratch)** — A playbook is still pending. The kit is small enough to read directly.
 
-## More at INEMA.CLUB
+## More at ARCKHÉ AI
 
-Find free guides and kits at **https://inema.club**
+Find free guides and kits at **https://arckhe**
